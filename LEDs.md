@@ -33,6 +33,10 @@ void loop() {
   delay(1000);                       // wait for a second
 }
 ```
+  - Run
+
+[![Video](https://i9.ytimg.com/vi/tl7hoUVor0o/mq2.jpg?sqp=CLSFw_0F&rs=AOn4CLDW5kV1F6Do4FpB37HN8cqu8uneWg)](https://youtu.be/tl7hoUVor0o)
+
 ## References
   - [LED resistance calculation](LED-resistance-calculation)
   - [Blink - Arduino tutorial](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Blink)
