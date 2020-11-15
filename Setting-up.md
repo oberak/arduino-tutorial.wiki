@@ -4,15 +4,16 @@
 ## LEDs
   - Calculation of resistance values ​​for LEDs
     + LED: 10pi / 2.1V, 20mA (Red, Green, Yellow)
+  - [LED Calculator](http://led.linear1.org/1led.wiz)
 ```
 # Vcc = Vf + Vr
-  * Vr = ?v (Voltage of Resistance)
-  * Vf = 2.1v (Voltage of LED)
-  * Vcc = 5v (input voltage. Arduino input)
+  * Vr = ?v (Resistance voltage)
+  * Vf = 2.1v (LED forward voltage)
+  * Vcc = 5v (Source voltage. Arduino input voltage)
 > 5v = 2.1v + Vr
 > Vr = 2.9v
 # resistance value = Vr / If
-  * If = 20mv (Current value of LED)
+  * If = 20mv (LED forward current)
 > 2.9 / 0.02 = 145 Ohm
 ```
 
