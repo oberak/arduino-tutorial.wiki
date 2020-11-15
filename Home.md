@@ -3,7 +3,8 @@ Welcome to the arduino-tutorial wiki!
 ## Setting up
 [Setting up](Setting-up)
 
-## Tutorial
+## Devices
+  - [LEDs](LEDs)
  
 ## Documents
   [LED resistance calculation](LED-resistance-calculation)
