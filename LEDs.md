@@ -4,6 +4,7 @@
     + Voltage: 2.1v
     + Current: 20mA
     + Colors: Red, Green, Yellow
+  - [Waterproof Metal LED](Waterproof-Metal-LED)
 
 ## Tutorial
 
