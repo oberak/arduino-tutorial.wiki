@@ -8,3 +8,6 @@
   - Current: 20mA
   - Size: 16Pi, 16mm
   - Color: Blue, Green Yellow
+
+## Circuit
+![Circuit](https://user-images.githubusercontent.com/12992884/99178887-2919dc80-275b-11eb-9d64-e43a33aff281.png)
