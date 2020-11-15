@@ -1,9 +1,9 @@
 ## LEDs
-  - Spec
-   + Size: 10pi, 10mm
-   + Voltage: 2.1v
-   + Current: 20mA
-   + Colors: Red, Green, Yellow
+  - Specifications
+    + Size: 10pi, 10mm
+    + Voltage: 2.1v
+    + Current: 20mA
+    + Colors: Red, Green, Yellow
 
 ## Tutorial
 
